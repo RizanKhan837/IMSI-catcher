@@ -1,4 +1,4 @@
-.vscode
 venv
-.env
 test*
+config.bat
+node_modules
